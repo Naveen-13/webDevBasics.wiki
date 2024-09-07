@@ -15,3 +15,5 @@ Break Element: It used to break the line eg. if we are writing a poem
 syntax <br />
 
 img is also a void element
+syntax:
+<img src="" alt="dolphin is swimming"
