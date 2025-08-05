@@ -1,3 +1,10 @@
+### Alert:
+It is used to create browser pop-up with only OK button
+alert("Enter message");
+
+### Prompt:
+It is similar to alert but it contains input box as well with OK and Cancel button
+
 var pmt = prompt("Type your tweet");
 
 var count = pmt.length;
