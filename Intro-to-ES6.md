@@ -1,17 +1,32 @@
 ### Alert:
 It is used to create browser pop-up with only OK button
-alert("Enter message");
+`alert("Enter message");`
 
 ### Prompt:
 It is similar to alert but it contains input box as well with OK and Cancel button
 
-var pmt = prompt("Type your tweet");
+`var pmt = prompt("Type your tweet");`
 
-var count = pmt.length;
-var leftCount = 280 - count;
+`var count = pmt.length;`
+
+`var leftCount = 280 - count;`
 
 alert("You have used written " + count + " characters, you have " + leftCount +  " charcters left!");
 
-//slicing function
-var slicedContent = pmt.slice(0,140);
-alert(slicedContent);
+### slicing function
+
+`var slicedContent = pmt.slice(0,140);`
+
+`alert(slicedContent);`
+
+### Problem 1:
+If user types name in any case e.g NAveeN the output should be Naveen
+
+Solution: 
+`var name = prompt("Enter Your Name");`
+
+`var firstLetter = name.slice(0,1);`
+
+`var name2 = name.slice(1,name.length);`
+
+`alert(firstLetter.toUpperCase() + name2.toLowerCase())`;
