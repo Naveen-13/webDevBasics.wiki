@@ -31,3 +31,8 @@ Solution:
 `var name2 = name.slice(1,name.length);`
 
 `alert(firstLetter.toUpperCase() + name2.toLowerCase())`;
+
+### Math floor Method:
+It is used to round a decimal number
+
+`Math.floor(3.5) = 3;`
