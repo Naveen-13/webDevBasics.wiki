@@ -32,7 +32,11 @@ Solution:
 
 `alert(firstLetter.toUpperCase() + name2.toLowerCase())`;
 
-### Math floor Method:
+### Math Methods:
 It is used to round a decimal number
 
 `Math.floor(3.5) = 3;`
+
+`Math.pow(base,power);`
+
+`Math.round(decimal);`
