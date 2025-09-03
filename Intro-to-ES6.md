@@ -40,3 +40,17 @@ It is used to round a decimal number
 `Math.pow(base,power);`
 
 `Math.round(decimal);`
+
+### Event Listners
+An event listener is a way to tell the browser:
+
+👉 “When something happens to this element (like a click, key press, mouse move, etc.), run this function.”
+
+It’s how we make web pages interactive.
+
+`<button id="btn">Click Me</button>`
+`<script>`
+  `document.getElementById("btn").addEventListener("click", function() {`
+    `alert("Button was clicked!");`
+  `});`
+`</script>`
