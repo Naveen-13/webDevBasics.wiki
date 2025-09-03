@@ -41,3 +41,26 @@ var buttonInnerHtml = this.innerHTML;
                 console.log(this.innerHTML)
                 break;
         }
+
+### High Order Functions
+A function that takes another function as an argument or returns a function as a result
+
+    function add(a, b) {
+        return a + b;
+    }
+    function subtract(a, b) {
+        return a - b;
+    }
+    function multiply(a, b) {
+        return a * b;
+    }
+    function divide(a, b) {
+        return a / b;
+    }
+
+    function calculator(a, b, operation) {
+        return operation(a, b);
+    }
+
+    console.log(calculator(10, 5, divide));
+
