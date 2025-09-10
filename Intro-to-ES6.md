@@ -41,7 +41,7 @@ It is used to round a decimal number
 
 `Math.round(decimal);`
 
-### Event Listners
+### Event Listeners for mouse click
 An event listener is a way to tell the browser:
 
 👉 “When something happens to this element (like a click, key press, mouse move, etc.), run this function.”
@@ -54,3 +54,10 @@ It’s how we make web pages interactive.
     `alert("Button was clicked!");`
   `});`
 `</script>`
+
+
+### Event Listener for Keyboard clicks
+
+document.addEventListener("keydown",function(event){
+    buttonCheck(event.key);
+})
