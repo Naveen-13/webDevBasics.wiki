@@ -29,13 +29,13 @@ document.querySelector("li a") // select li tag and then a
 document.querySelector("li.item") //these should be at same level i.e li tag should have a class item
 
 ### Changing class
-function playAnimation(key){
-    var activeButton = document.querySelector("." + key);
-    activeButton.classList.add("pressed");
-    setTimeout(function(){
-        activeButton.classList.remove("pressed")
-    }, 100);
-};
+    function playAnimation(key){
+        var activeButton = document.querySelector("." + key);
+        activeButton.classList.add("pressed");
+        setTimeout(function(){
+            activeButton.classList.remove("pressed")
+        }, 100);
+    };
 
 ### Read about .innerHTML and .textContent
 
