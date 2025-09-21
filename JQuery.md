@@ -21,3 +21,10 @@ $("h1").removeClass("class1");
 $("h1").hasClass("class1");
 
 $("h1").addClass("class1 margin-50");
+
+### changing text
+
+$("h1").text("Bye World");
+
+$("button").html("<em>Don't Click Me</em>");  //.html method is used to manupluate the html
+
