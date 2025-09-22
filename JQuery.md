@@ -28,3 +28,34 @@ $("h1").text("Bye World");
 
 $("button").html("<em>Don't Click Me</em>");  //.html method is used to manupluate the html
 
+### Changing the attribute
+
+$("a").attr("href", "https://www.yahoo.com")
+
+### Using addListener via jQuery
+
+on click of h1 element changing the color
+
+    $("h1").click(function(){
+        $("h1").css("color", "yellow")
+    });
+
+on click of button changing the h1 color
+
+    $("button").click(function(){
+        $("h1").css("color", "purple")
+    });
+
+keypress addlistner
+    $("input").keypress(function(event){
+        console.log(event.key)
+    })
+
+
+    $(document).keypress(function(event){
+        $("h1").text(event.key)
+    })
+
+    $(document).on("mouseover", function(){
+        $("h1").css("color", "black")
+    })
