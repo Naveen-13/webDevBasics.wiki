@@ -57,6 +57,7 @@ keypress addlistner
     })
 
 on method isn like generic, first we have to mention the event name and then callback function
+
     $(document).on("mouseover", function(){
         $("h1").css("color", "black")
     })
