@@ -61,3 +61,14 @@ on method isn like generic, first we have to mention the event name and then cal
     $(document).on("mouseover", function(){
         $("h1").css("color", "black")
     })
+
+### Adding and removing elements
+
+$("h1").before("<button>New</button>");
+$("h1").after("<button>New</button>");
+$("h1").prepend("<button>New</button>");
+$("h1").append("<button>New</button>");
+
+
+before and after creates the element before and after the h1 tag in the html file
+prepend and append creates the element on the same level/inside of h1 tag
