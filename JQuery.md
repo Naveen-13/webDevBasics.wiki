@@ -65,8 +65,11 @@ on method isn like generic, first we have to mention the event name and then cal
 ### Adding and removing elements
 
 $("h1").before("<button>New</button>");
+
 $("h1").after("<button>New</button>");
+
 $("h1").prepend("<button>New</button>");
+
 $("h1").append("<button>New</button>");
 
 
