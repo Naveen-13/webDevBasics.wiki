@@ -16,10 +16,24 @@ selector, selector{
 ### C) Descendant (descendant it works like ancestor descendant)
 selector selector {}
 
-d) Chaining 
+### d) Chaining 
 selectorselector{}
 
     h1#id.class1{
       color: black;
     }
+
+## 3. CSS Postioning
+
+a) static : this is the default postion
+
+b) Relative : element is positioned relative to its original normal position. we can apply properties like top, left, right, bottom
+
+c) Absolute: The element is removed from the normal flow and positioned relative to its nearest "positioned" ancestor (any parent with a position other than static).
+
+d) Fixed: The element is removed from the flow and positioned relative to the viewport (the browser window).
+
+Behavior: It stays in the exact same spot even when you scroll the page.
+
+Common Use: Navigation bars or "Back to Top" buttons.
 
