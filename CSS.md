@@ -10,10 +10,10 @@ selector, selector{
       color: black;
     }
 
-### b) child (The next selector will be child)
+### b) child (The next selector will be child. This is more specific than the descendant selector. It only selects elements that are immediate children of a parent.)
  selector > selector {}
 
-### C) Descendant (descendant it works like ancestor descendant)
+### C) Descendant (descendant it works like ancestor descendant. It selects all elements that are inside a specified element, no matter how deeply nested they are.)
 selector selector {}
 
 ### d) Chaining 
