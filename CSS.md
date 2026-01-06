@@ -58,3 +58,29 @@ While it was once the primary way to build entire layouts, it is now mostly used
 Ensures the element sits below all floated elements. other values are right, left
 
 ## 5. Media Queries
+It will target 680px and below it 
+
+        @media (max-width: 680px) {
+          h1 {
+            font-size: 3.5rem;
+            text-align: center;
+          }
+        }
+
+and min-width targets given value and its above size 
+
+        @media (min-width: 1200px) {
+          h1 {
+            font-size: 3.5rem;
+            text-align: center;
+          }
+        }
+
+min and max combined
+        @media (min-width: 660px) and (max-width: 1200px) {
+          h1 {
+            font-size: 3.5rem;
+            text-align: center;
+          }
+        }
+
