@@ -77,6 +77,7 @@ and min-width targets given value and its above size
         }
 
 min and max combined
+
         @media (min-width: 660px) and (max-width: 1200px) {
           h1 {
             font-size: 3.5rem;
@@ -84,3 +85,5 @@ min and max combined
           }
         }
 
+
+## Flexbox
