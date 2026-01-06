@@ -51,9 +51,9 @@ This is a hybrid of the two. It stays "in-line" (doesn't start a new line), but 
 ### d). display: none
 This completely removes the element from the page.
 
-### float: left
-While it was once the primary way to build entire layouts, it is now mostly used for wrapping text around images.
+### e). float: left
+While it was once the primary way to build entire layouts, it is now mostly used for wrapping text around images. other values are right
 
-### clear: both 
-Ensures the element sits below all floated elements.
+### f). clear: both 
+Ensures the element sits below all floated elements. other values are right, left
 
