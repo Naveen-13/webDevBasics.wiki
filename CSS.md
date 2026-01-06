@@ -37,3 +37,23 @@ Behavior: It stays in the exact same spot even when you scroll the page.
 
 Common Use: Navigation bars or "Back to Top" buttons.
 
+## CSS Display Properties
+
+### a). display: block
+Block elements start on a new line and take up the full width available, stretching to the left and right as far as they can.
+
+### b). display: inline
+Inline elements do not start on a new line. They only take up as much width as necessary for their content.
+
+### c). display: inline-block
+This is a hybrid of the two. It stays "in-line" (doesn't start a new line), but it behaves like a "block" in terms of styling.
+
+### d). display: none
+This completely removes the element from the page.
+
+### float: left
+While it was once the primary way to build entire layouts, it is now mostly used for wrapping text around images.
+
+### clear: both 
+Ensures the element sits below all floated elements.
+
