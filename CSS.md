@@ -37,7 +37,7 @@ Behavior: It stays in the exact same spot even when you scroll the page.
 
 Common Use: Navigation bars or "Back to Top" buttons.
 
-## CSS Display Properties
+## 4. CSS Display Properties
 
 ### a). display: block
 Block elements start on a new line and take up the full width available, stretching to the left and right as far as they can.
@@ -57,3 +57,4 @@ While it was once the primary way to build entire layouts, it is now mostly used
 ### f). clear: both 
 Ensures the element sits below all floated elements. other values are right, left
 
+## 5. Media Queries
