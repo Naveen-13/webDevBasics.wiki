@@ -86,7 +86,7 @@ min and max combined
         }
 
 
-## Flexbox
+## 6. Flexbox
 Flexbox (Flexible Box Layout) is a 1D (one-dimensional) layout model. Think of it as a "smart container" that knows how to distribute space among its children.
 
 Flexbox works on a parent-child relationship.
@@ -100,6 +100,16 @@ Flex Items: All direct children of that container.
     order
     flex-wrap
     justify-content
-    align-items
-    align-self
-    align-content
+    align-items       parent
+    align-self        child
+    align-content     parent          this will only work if flex-wrap : wrap property is ON
+    flex-grow         child
+    flex-shrink       child
+
+## 7. Flex Sizing(Grow & Shrink)
+How flex sizing works is based on priority list (Content width > width > flex-basis > min-width/max-width)
+
+by default flex-grow is OFF and by default the flex-shrink is ON and the item will grow till the content width and shrink till max word size
+
+    flex-basis: auto  //means it will give the width as per the content and if we want to set each same size then switch it OFF by 0
+    flex: 1 1 0; // this is shortcut first is flex-grow, flex-shrink, flex-basis 
