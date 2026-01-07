@@ -94,9 +94,9 @@ Flex Container: The parent element where you apply display: flex;
 Flex Items: All direct children of that container.
 
     Property	        Applies to	Controls
-    display: flex	Parent	       Activates Flexbox
+    display: flex	Parent	       Activates Flexbox other are inline-flex, inline, block etc
     flex-direction	Parent	       Row or Column layout
     justify-content	Parent	       Alignment on Main Axis
     align-items	        Parent	       Alignment on Cross Axis
-    flex-grow	        Child	       How much an item expands
+    flex-basis	        Child	       How much an item expands 100px
     order	        Child	       The visual sequence of items
