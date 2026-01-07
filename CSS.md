@@ -87,3 +87,16 @@ min and max combined
 
 
 ## Flexbox
+Flexbox (Flexible Box Layout) is a 1D (one-dimensional) layout model. Think of it as a "smart container" that knows how to distribute space among its children.
+
+Flexbox works on a parent-child relationship.
+Flex Container: The parent element where you apply display: flex;
+Flex Items: All direct children of that container.
+
+    Property	        Applies to	Controls
+    display: flex	Parent	       Activates Flexbox
+    flex-direction	Parent	       Row or Column layout
+    justify-content	Parent	       Alignment on Main Axis
+    align-items	        Parent	       Alignment on Cross Axis
+    flex-grow	        Child	       How much an item expands
+    order	        Child	       The visual sequence of items
