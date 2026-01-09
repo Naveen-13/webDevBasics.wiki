@@ -105,6 +105,7 @@ Flex Items: All direct children of that container.
     align-content     parent          this will only work if flex-wrap : wrap property is ON
     flex-grow         child
     flex-shrink       child
+    text-align
 
 ## 7. Flex Sizing(Grow & Shrink)
 How flex sizing works is based on priority list (Content width > width > flex-basis > min-width/max-width)
@@ -113,3 +114,24 @@ by default flex-grow is OFF and by default the flex-shrink is ON and the item wi
 
     flex-basis: auto  //means it will give the width as per the content and if we want to set each same size then switch it OFF by 0
     flex: 1 1 0; // this is shortcut first is flex-grow, flex-shrink, flex-basis 
+
+## 8. Grid Layout 
+It is a two-dimensional layout system, meaning it can handle both rows and columns
+Like Flexbox, Grid relies on a relationship between a container and its items.
+
+Grid Container: The element with display: grid.
+
+Grid Items: All direct children of that container.
+
+Unlike Flexbox, you must define the structure of the grid on the parent container.
+
+grid-template-columns: Defines the width of each column.
+
+grid-template-rows: Defines the height of each row.
+
+### Grid Sizing
+Fixed size:
+Auto size:
+Fractional size:
+Min Max size:
+Repeat:
