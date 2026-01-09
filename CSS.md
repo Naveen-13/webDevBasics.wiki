@@ -131,7 +131,53 @@ grid-template-rows: Defines the height of each row.
 
 ### Grid Sizing
 Fixed size:
+It will keep the size fixed in all size of the windows
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 200px 500px;
+      grid-template-rows: 200px 200px; 
+    } 
+
 Auto size:
+Auto will take the all the space in case column if there is and in case of row it will take space according to the content
+
+    .grid-container{
+      display: grid;
+      grid-template-columns: 100px auto;
+      grid-template-rows: 200px auto;
+      gap:10px
+    }
+
 Fractional size:
+Distributes the remaining space into flexible "fractions."
+
+    .grid-container{
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      grid-template-rows: 2fr 2fr;
+      gap:10px;
+      width : 800px;
+    }
+
 Min Max size:
+Sets a floor and a ceiling for the size.
+In below example the first column will be 400px at start if space available and 100px min if shrunk.
+
+    .grid-container{
+      display: grid;
+      grid-template-columns: minmax(100px, 400px) 200px;
+      grid-template-rows: 200px 200px;
+      gap:10px
+    }
+
 Repeat:
+A shorthand to write multiple identical columns or rows quickly.
+
+    .container{
+      display: grid;
+      grid-template-columns: repeat(8, 1fr); /* Creates 8 identical columns, each 1fr wide */
+      grid-template-rows: repeat(8, 1fr);
+      gap: 0px;
+      width: 800px;
+    }
