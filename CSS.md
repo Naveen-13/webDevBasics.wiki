@@ -181,3 +181,5 @@ A shorthand to write multiple identical columns or rows quickly.
       gap: 0px;
       width: 800px;
     }
+
+NOTE: grid-auto-rows: 300px; this property will set any newly added div to 300px row size similarly we set auto-column size as well
