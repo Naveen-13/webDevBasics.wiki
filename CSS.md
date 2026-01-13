@@ -119,15 +119,37 @@ by default flex-grow is OFF and by default the flex-shrink is ON and the item wi
 It is a two-dimensional layout system, meaning it can handle both rows and columns
 Like Flexbox, Grid relies on a relationship between a container and its items.
 
-Grid Container: The element with display: grid.
+### 1. Parent Properties (The Container)
+These properties define the "skeleton" of your layout.
 
-Grid Items: All direct children of that container.
+display: grid;: Turns an element into a grid container.
 
-Unlike Flexbox, you must define the structure of the grid on the parent container.
-
-grid-template-columns: Defines the width of each column.
+grid-template-columns: Defines the width of each column (e.g., 200px 1fr auto).
 
 grid-template-rows: Defines the height of each row.
+
+gap: Sets the spacing between all rows and columns (shorthand for row-gap and column-gap).
+
+justify-items: Aligns items horizontally inside their cells (e.g., start, center, stretch).
+
+align-items: Aligns items vertically inside their cells.
+
+grid-template-areas
+
+### 2. Child Properties (The Items)
+These properties tell specific children exactly where they should live on the grid map.
+
+grid-column-start / grid-column-end: Tells an item which vertical lines to start and end on.
+
+grid-column: A shorthand for the start and end (e.g., 1 / 3 or 1 / span 2).
+
+grid-row: A shorthand for row placement (e.g., 2 / 4).
+
+grid-area: A massive shorthand for both columns and rows, or used to assign an item to a named area.
+
+justify-self: Overrides the parent's justify-items for one specific item.
+
+grid-area
 
 ### Grid Sizing
 Fixed size:
