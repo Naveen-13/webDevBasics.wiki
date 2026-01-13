@@ -145,11 +145,11 @@ grid-column: A shorthand for the start and end (e.g., 1 / 3 or 1 / span 2).
 
 grid-row: A shorthand for row placement (e.g., 2 / 4).
 
-grid-area: A massive shorthand for both columns and rows, or used to assign an item to a named area.
+grid-area: grid-area accepts four values separated by slashes: grid-row-start, grid-column-start, grid-row-end, followed by grid-column-end.
 
 justify-self: Overrides the parent's justify-items for one specific item.
 
-grid-area
+grid-area : 1 / 2 / 3 / 4; /* Starts at row 1, col 2 | Ends at row 3, col 4 */
 
 ### Grid Sizing
 Fixed size:
