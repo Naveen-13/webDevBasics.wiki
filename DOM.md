@@ -34,6 +34,10 @@ document.querySelector("li.item") //these should be at same level i.e li tag sho
 
     .innerHTML: Sees the string as HTML. It tells the browser, "Take these tags and turn them into real elements (bolding, links, etc.)."
 
+### Manipulating the attributes
+
+    document.querySelector("a").setAttribute("href","www.bing.com");
+
 ### Changing class
 We can add/remove/toggle the class to any element
 
