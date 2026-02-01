@@ -28,6 +28,12 @@ document.querySelector("li a") // select li tag and then a
 
 document.querySelector("li.item") //these should be at same level i.e li tag should have a class item
 
+### Text Manipulation
+
+    .textContent: Sees everything as plain text. If you include HTML tags like <b>, it will literally print the letters "<b>" on the screen.
+
+    .innerHTML: Sees the string as HTML. It tells the browser, "Take these tags and turn them into real elements (bolding, links, etc.)."
+
 ### Changing class
 We can add/remove/toggle the class to any element
 
