@@ -30,6 +30,7 @@ document.querySelector("li.item") //these should be at same level i.e li tag sho
 
 ### Changing class
 We can add/remove/toggle the class to any element
+
     document.querySelector("").classList.add("className");
     document.querySelector("").classList.remove("className");
     document.querySelector("").classList.toggle("className");
