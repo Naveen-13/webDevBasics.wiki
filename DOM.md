@@ -29,6 +29,11 @@ document.querySelector("li a") // select li tag and then a
 document.querySelector("li.item") //these should be at same level i.e li tag should have a class item
 
 ### Changing class
+We can add/remove/toggle the class to any element
+    document.querySelector("").classList.add("className");
+    document.querySelector("").classList.remove("className");
+    document.querySelector("").classList.toggle("className");
+
     function playAnimation(key){
         var activeButton = document.querySelector("." + key);
         activeButton.classList.add("pressed");
