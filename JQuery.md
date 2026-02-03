@@ -76,7 +76,7 @@ $("h1").append("<button>New</button>");
 $("h1").remove(); // will remove all h1 tag elements
 
 before and after creates the element before and after the h1 tag in the html file
-prepend(will add after the "<h1>" opening tag) and append (will add before "</h1>" clsoing tag) creates the element on the same level/inside of h1 tag
+prepend(will add after the "h1" opening tag) and append (will add before "h1" clsoing tag) creates the element on the same level/inside of h1 tag
 
 ### Animation with jQuery
 
