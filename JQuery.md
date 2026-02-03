@@ -18,13 +18,13 @@ $("h1").addClass("class1");
 
 $("h1").removeClass("class1");
 
-$("h1").hasClass("class1");
+$("h1").hasClass("class1"); // will return the boolean value whether it has class1 
 
 $("h1").addClass("class1 margin-50");
 
 ### changing text
 
-$("h1").text("Bye World");
+$("h1").text("Bye World"); // it will only changes the content i.e text
 
 $("button").html("<em>Don't Click Me</em>");  //.html method is used to manupluate the html
 
@@ -56,7 +56,7 @@ keypress addlistner
         $("h1").text(event.key)
     })
 
-on method isn like generic, first we have to mention the event name and then callback function
+The addlistener can be described as below also using .on
 
     $(document).on("mouseover", function(){
         $("h1").css("color", "black")
@@ -73,5 +73,23 @@ $("h1").prepend("<button>New</button>");
 $("h1").append("<button>New</button>");
 
 
+$("h1").remove(); // will remove all h1 tag elements
+
 before and after creates the element before and after the h1 tag in the html file
-prepend and append creates the element on the same level/inside of h1 tag
+prepend(will add after the <h1> opening tag) and append (will add before </h1> clsoing tag) creates the element on the same level/inside of h1 tag
+
+### Animation with jQuery
+    $("button").on("click", function(){
+        $("h1").hide() // will hide the h1 on button
+        $("h1").show();
+        $("h1").toggle(); //on first click it will hide and on 2nd click will show
+        $("h1").fadeIn();
+        $("h1").fadeOut();
+        $("h1").fadeToggle();
+        $("h1").slideUp();
+        $("h1").slideUp();
+        $("h1").slideToggle();
+        $("h1").animate({opacity : 0.5}); //in animate we can only use those properties for which value is numeric
+        $("h1")..slideUp().slideUp().animate({opacity : 0.5});  //chaining 
+    })
+    

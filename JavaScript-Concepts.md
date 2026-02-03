@@ -76,12 +76,54 @@ Meaning for any button click run the anonymous function an play a sound
     document.querySelectorAll("button")[i].addEventListener("click", function () {
      var audio = new Audio('audio_file.mp3');
      audio.play();
-     }
+     })
     }
+
+Listning to the any keyboard press on the website
+    document.addEventListener("keydown", function(event){
+        drumPressed(event.key)
+    });
 
 ### JavaScript Objects
 
     var object1 = {};  //plain syntax
     var object1 = {
-        
+        name : "Naveen",
+        height: 6,
+        Phone: 9922313131
+        this.clean = function (){
+            alert("Cleaning in progress....")
+        }
     }
+
+To access the oject use
+
+    object1.name;
+    object1.clean();
+
+### Constuction Function 
+
+    function BellBoy(name, age, hasWorkPermit, languages){    //Remember constuctor function starts with capital letter
+        this.name = name;
+        this.age = age;
+        this.hasWorkPermit = hasWorkPermit;
+        this.languages = languages;
+        this.clean = function (){
+            alert("Cleaning in progress....")
+        }
+    }
+
+Iniliatize Object 
+
+    var bellBoy1 = new BellBoy("jhon", 19, true, ["English", "spanish"]);
+
+### TimeOut Function
+
+It is function with takes anyonoms fuction and time as input 
+
+    setTimeout(function(){  //meaning change the class after 150 millinsecond
+        activeButton.classList.remove("pressed");
+    }, 150);
+
+
+
