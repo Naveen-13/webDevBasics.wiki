@@ -68,3 +68,12 @@ A function that takes another function as an argument or returns a function as a
 
     var audio = new Audio('audio_file.mp3');
     audio.play();
+
+### Event Listeners
+Meaning for any button click run the anonymous function an play a sound
+    for (var i = 0; i < document.querySelectorAll(".drum").length; i++) {
+    document.querySelectorAll("button")[i].addEventListener("click", function () {
+     var audio = new Audio('audio_file.mp3');
+     audio.play();
+     }
+    }
