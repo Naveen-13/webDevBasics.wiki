@@ -79,4 +79,6 @@ Meaning for any button click run the anonymous function an play a sound
      }
     }
 
-### javascript Objects
+### JavaScript Objects
+
+    var object1 = {};  //plain syntax
