@@ -78,3 +78,5 @@ Meaning for any button click run the anonymous function an play a sound
      audio.play();
      }
     }
+
+### javascript Objects
