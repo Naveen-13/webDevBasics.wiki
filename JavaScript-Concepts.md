@@ -82,3 +82,4 @@ Meaning for any button click run the anonymous function an play a sound
 ### JavaScript Objects
 
     var object1 = {};  //plain syntax
+    var object1 = {
