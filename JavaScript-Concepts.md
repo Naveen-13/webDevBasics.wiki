@@ -64,3 +64,7 @@ A function that takes another function as an argument or returns a function as a
 
     console.log(calculator(10, 5, divide));
 
+### How to play Audio
+
+    var audio = new Audio('audio_file.mp3');
+    audio.play();
