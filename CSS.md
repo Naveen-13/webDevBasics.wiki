@@ -57,6 +57,11 @@ While it was once the primary way to build entire layouts, it is now mostly used
 ### f). clear: both 
 Ensures the element sits below all floated elements. other values are right, left
 
+    <div>	Block	Takes up the full width; starts on a new line.
+    <p>	Block	Takes up the full width; starts on a new line; has default margins.
+    <span>	Inline	Only takes up as much width as its content; stays on the same line.
+    <img>	Inline-Block*	Sits on the same line (inline) but allows you to set width/height (block).
+
 ## 5. Media Queries
 It will target 680px and below it 
 
