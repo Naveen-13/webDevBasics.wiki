@@ -162,6 +162,10 @@ justify-self: Overrides the parent's justify-items for one specific item.
 
 grid-area : 1 / 2 / 3 / 4; /* Starts at row 1, col 2 | Ends at row 3, col 4 */
 
+grid-column: span 3; //extends the box to 3 column
+
+grid-row: span 2; //extends the box to 3 rows
+
 ### Grid Sizing
 Fixed size:
 It will keep the size fixed in all size of the windows
