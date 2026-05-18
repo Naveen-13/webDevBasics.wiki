@@ -116,9 +116,15 @@ Flex Items: All direct children of that container.
 How flex sizing works is based on priority list (Content width > width > flex-basis > min-width/max-width)
 
 by default flex-grow is OFF and by default the flex-shrink is ON and the item will grow till the content width and shrink till max word size
-
-    flex-basis: auto  //means it will give the width as per the content and if we want to set each same size then switch it OFF by 0
-    flex: 1 1 0; // this is shortcut first is flex-grow, flex-shrink, flex-basis 
+ 
+    width: 100px //it will set the flex items to 100px when there is enough space and will shrink to longest word in case of less space
+    flex-basis: 200px //it will set the flex items to 200px when there is enough space and will shrink to longest word in case of less space, grow will 
+    be disabled
+    flex-basis: auto  //means it will give the width as per the content and if we want to set each same size then set it to zero
+    max-width: 100px // item is only allowed to grow till 100px and in less space it will take longest word
+    min-width: 200px // the item cannot go below the 200px 
+    flex: 1 1 0; // this is shortcut first is flex-grow, flex-shrink, flex-basis
+ 
 
 ## 8. Grid Layout 
 It is a two-dimensional layout system, meaning it can handle both rows and columns
