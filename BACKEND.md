@@ -5,3 +5,7 @@
 4. install Express package - npm i express
 5. Write server application in index.js
 6. start server - node index.js
+
+
+Note: I you are importing others project just run npm install first then node index.js
+
